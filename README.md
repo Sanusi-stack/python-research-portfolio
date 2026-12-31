@@ -34,3 +34,34 @@ It uses synthetic example data and does not contain VOX production code.
 ### Development note
 
 AI assistance was used during development. The code is intended to be reviewed, understood and further developed by the portfolio author.
+
+## Project 2: Student Performance Analysis
+
+A reproducible Python research project exploring factors associated with mathematics performance using the UCI Student Performance dataset.
+
+### Features
+
+- Dataset inspection and validation.
+- Descriptive statistical analysis.
+- Spearman rank correlation.
+- Kruskal-Wallis statistical testing.
+- Four data visualisations.
+- Research report discussing findings and limitations.
+
+### Technologies
+
+- Python 3
+- Pandas
+- Matplotlib
+- Seaborn
+- SciPy
+
+### Key Findings
+
+The analysis examines associations between study time, school absences, earlier assessment grades and final mathematics performance.
+
+It includes statistical interpretation and acknowledges the limitations of observational data.
+
+### Project Files
+
+See the [Student Performance Analysis project](student-performance-analysis/) for the source code, dataset, results and instructions.
