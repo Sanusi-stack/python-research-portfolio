@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/*.zip
+data/.*zip_old
+data/student-por.csv
+data/student-merge.R
+data/student.txt
+.DS_Store
